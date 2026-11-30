@@ -9,7 +9,7 @@ public class MaxCountCoin {
 		Integer coin[]= {1,2,5,10,20,50,100,200,500,2000};
 		Arrays.sort(coin,Comparator.reverseOrder());
 		
-		int amount=590;
+		int amount=500;
 		int coinCount=0;
 		ArrayList<Integer> ans=new ArrayList<>();
 		

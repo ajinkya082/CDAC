@@ -7,7 +7,7 @@ public class Test {
 		l.add(2);
 		l.add("Ajinkya");
 		l.add("efd");
-		l.remove(2);
+		l.remove(2); 
 //		l.clear();
 //		l.addFirst("asd");
 		l.add("adad");
