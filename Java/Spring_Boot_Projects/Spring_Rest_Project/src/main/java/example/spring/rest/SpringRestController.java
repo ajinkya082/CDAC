@@ -20,7 +20,7 @@ public class SpringRestController {
 	@GetMapping("/founders")
 	public List<Founder> getFounders() {
 		Founder f1= new Founder("James","Baba",83);
-		Founder f2= new Founder("Python","Snake",86);
+		Founder f2= new Founder("test","test",69);
 		return  Arrays.asList(f1,f2);
 	}
 }	
