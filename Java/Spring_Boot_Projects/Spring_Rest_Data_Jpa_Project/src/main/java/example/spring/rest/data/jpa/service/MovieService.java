@@ -40,4 +40,27 @@ public class MovieService {
 	public void deleteMovieById(Integer movieId) {
 		movieRepo.deleteById(movieId);
 	}
+	
+	public Collection<Movie> getMovieByGenre(String genre){
+		return movieRepo.findByGenre(genre);
+	}
+	
+	public Collection<Movie> getMovieByDuration(int duration){
+		return movieRepo.findByDuration(duration);
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 }
