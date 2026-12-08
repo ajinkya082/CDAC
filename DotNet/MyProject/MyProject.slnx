@@ -3,4 +3,13 @@
   <Project Path="02Demo/02Demo.csproj" />
   <Project Path="03Demo/03Demo.csproj" />
   <Project Path="04Demo/04Demo.csproj" />
+  <Project Path="05Demo_Oop_Inheritance/05Demo_Oop_Inheritance.csproj" Id="3b4c8477-4638-47c4-a4ca-fbd47a348dbe" />
+  <Project Path="06Demo_Oop_Inheritance/06Demo_Oop_Inheritance.csproj" Id="1b8ba8d2-103a-41e0-8e93-c4c72d3bad3d" />
+  <Project Path="07Demo_Properties/07Demo_Properties.csproj" Id="a7728284-1dfd-416b-a1b0-0d6d3cdf9563" />
+  <Project Path="08Demo_Oop_Sealed/08Demo_Oop_Sealed.csproj" Id="4084805f-e680-4f42-87d3-0270d870a72d" />
+  <Project Path="09Demo_Oop_Interface/09Demo_Oop_Interface.csproj" Id="2af0cf50-45ff-4ed7-bf7b-4ec4dc020019" />
+  <Project Path="10Demo_Oop_Interface/10Demo_Oop_Interface.csproj" Id="8a761782-53ff-4cdb-b23e-b1ee5e99872b" />
+  <Project Path="11Demo_Oop_Interface/11Demo_Oop_Interface.csproj" Id="5cd29680-a8bf-4fe6-b63d-0471a25fa6d3" />
+  <Project Path="13Demo_Oop_Abstraction/13Demo_Oop_Abstraction.csproj" Id="f27f0e65-843b-47b2-aebf-e81f99747ca1" />
+  <Project Path="13Demo_Oop_Interface/12Demo_Oop_Interface.csproj" Id="cdb2934d-39fe-4861-90fc-a23190472314" />
 </Solution>
