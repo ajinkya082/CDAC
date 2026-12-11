@@ -12,4 +12,22 @@
   <Project Path="11Demo_Oop_Interface/11Demo_Oop_Interface.csproj" Id="5cd29680-a8bf-4fe6-b63d-0471a25fa6d3" />
   <Project Path="13Demo_Oop_Abstraction/13Demo_Oop_Abstraction.csproj" Id="f27f0e65-843b-47b2-aebf-e81f99747ca1" />
   <Project Path="13Demo_Oop_Interface/12Demo_Oop_Interface.csproj" Id="cdb2934d-39fe-4861-90fc-a23190472314" />
+  <Project Path="14Demo_Oop_Inheritance/14Demo_Oop_Inheritance.csproj" Id="a35ca4ee-ec22-451b-aee1-778526473ff3" />
+  <Project Path="15Demo_Oop_Notepad/15Demo_Oop_Notepad.csproj" Id="9a6f9e03-9f04-4b07-8a5f-4d9049ed2b97" />
+  <Project Path="16Demo_Library/16Demo_Library.csproj" Id="42d0ef2a-3100-4b00-bb05-ae0f8ca9c59d" />
+  <Project Path="17Demo_Oop_Lib_Console/17Demo_Oop_Lib_Console.csproj" Id="41941598-1103-4cfc-a13f-5e456cef6cba" />
+  <Project Path="18Demo_Delegate/18Demo_Delegate.csproj" Id="04b485f6-e503-4ce5-9435-e2e522a7c588" />
+  <Project Path="19Demo_MultiCast/19Demo_MultiCastDelegate.csproj" Id="747ad0ee-418a-4b5d-8e20-2704c61266c0" />
+  <Project Path="20Demo_Events_Program/20Demo_Events_Program.csproj" Id="7f1aee8d-dfcc-48de-b91b-c54e0db5e899" />
+  <Project Path="21Demo_ObserverDesignPattern/21Demo_ObserverDesignPattern.csproj" Id="1b8652b4-9949-4d4e-a77d-5fcc0c3c81e9" />
+  <Project Path="22Demo_Collection/22Demo_Collection.csproj" Id="42cfafb0-0904-4a6d-8fe8-d2f2a92619e5" />
+  <Project Path="23Demo_Generic/23Demo_Generic.csproj" Id="fdae505c-0c97-4f03-9350-b4f7e4665dfb" />
+  <Project Path="25Demo_FileIO/25Demo_FileIO.csproj" Id="7eb411de-4d4c-4b4e-a27a-40f7aa5faef5" />
+  <Project Path="26Demo_BinaryFormatter/26Demo_BinaryFormatter.csproj" Id="3ddca36f-86a3-41ef-b309-983a927e22a8" />
+  <Project Path="27Demo_XMLSerialization/27Demo_XMLSerialization.csproj" Id="02c604e4-2324-4d28-b478-526573ac4730" />
+  <Project Path="28Demo_MyLib/28Demo_MyLib.csproj" Id="34e689e7-36d7-4949-8cfa-5704da540b62" />
+  <Project Path="29Demo_Reflection/29Demo_Reflection.csproj" Id="4a083ffd-77a4-4130-b4e7-88cad87ae95c" />
+  <Project Path="OnlineFoodDeliverySystemAssignment/OnlineFoodDeliverySystemAssignment.csproj" Id="54a870c9-2240-45cd-a83c-7c5b02d0eb80" />
+  <Project Path="OnlineFoodDeliverySystem_Console_App/OnlineFoodDeliverySystem_Console_App.csproj" Id="0b4fa7ae-2072-4f20-aa31-89a46d24685b" />
+  <Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="78074f69-0298-4a87-ae33-2b7bcf4c5d13" />
 </Solution>
