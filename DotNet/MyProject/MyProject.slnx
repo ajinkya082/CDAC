@@ -22,11 +22,19 @@
   <Project Path="21Demo_ObserverDesignPattern/21Demo_ObserverDesignPattern.csproj" Id="1b8652b4-9949-4d4e-a77d-5fcc0c3c81e9" />
   <Project Path="22Demo_Collection/22Demo_Collection.csproj" Id="42cfafb0-0904-4a6d-8fe8-d2f2a92619e5" />
   <Project Path="23Demo_Generic/23Demo_Generic.csproj" Id="fdae505c-0c97-4f03-9350-b4f7e4665dfb" />
+  <Project Path="24Demo_GenericCollection/24Demo_GenericCollection.csproj" Id="a8645774-c5ea-4b9f-ba84-99f5802ada21" />
   <Project Path="25Demo_FileIO/25Demo_FileIO.csproj" Id="7eb411de-4d4c-4b4e-a27a-40f7aa5faef5" />
   <Project Path="26Demo_BinaryFormatter/26Demo_BinaryFormatter.csproj" Id="3ddca36f-86a3-41ef-b309-983a927e22a8" />
   <Project Path="27Demo_XMLSerialization/27Demo_XMLSerialization.csproj" Id="02c604e4-2324-4d28-b478-526573ac4730" />
   <Project Path="28Demo_MyLib/28Demo_MyLib.csproj" Id="34e689e7-36d7-4949-8cfa-5704da540b62" />
   <Project Path="29Demo_Reflection/29Demo_Reflection.csproj" Id="4a083ffd-77a4-4130-b4e7-88cad87ae95c" />
+  <Project Path="30Demo_MyLib/30Demo_MyLib.csproj" Id="2a0b10e3-b621-4876-a261-4002776d7eee" />
+  <Project Path="31Demo_MyApp/31Demo_MyApp.csproj" Id="6fe74b5a-d0a8-4dd3-8747-f5c347a9ed84" />
+  <Project Path="32Demo_EmpClass/32Demo_EmpClass.csproj" Id="acf7fbe1-6886-4703-9dae-4ed386b6164f" />
+  <Project Path="33My_ORMAttributes/33My_ORMAttributes.csproj" Id="0b0f4a98-abed-4dae-bd9b-9859cfe7617d" />
+  <Project Path="34Demo_POCO/34Demo_POCO.csproj" Id="8fbf80f7-873e-47f6-9b46-30a2554e172b" />
+  <Project Path="35Demo_MyORM/35Demo_MyORM.csproj" Id="70d81244-1d67-473c-8aa3-0380502dafe9" />
+  <Project Path="36Demo_CSharpFeatures/36Demo_CSharpFeatures.csproj" Id="79549be4-83a4-4db8-949d-e22571c0790f" />
   <Project Path="OnlineFoodDeliverySystemAssignment/OnlineFoodDeliverySystemAssignment.csproj" Id="54a870c9-2240-45cd-a83c-7c5b02d0eb80" />
   <Project Path="OnlineFoodDeliverySystem_Console_App/OnlineFoodDeliverySystem_Console_App.csproj" Id="0b4fa7ae-2072-4f20-aa31-89a46d24685b" />
   <Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="78074f69-0298-4a87-ae33-2b7bcf4c5d13" />
