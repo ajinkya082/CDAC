@@ -1,9 +1,12 @@
-﻿namespace _36Demo_CSharpFeatures
+﻿using System.Text.Json;
+
+namespace _36Demo_CSharpFeatures
 {
     internal class Program
     {
         static void Main(string[] args)
         {
+            string filePath = @"C:\Users\Ajinkya\OneDrive\Attachments\Desktop\CDAC\DotNet\MyProject\36Demo_CSharpFeatures\Data\HolderData1.txt";
             #region Partial Class
             //CMath cmath = new CMath();
             //cmath.Add(2, 5);
@@ -73,7 +76,7 @@
             #endregion
 
             #region Extension Method
-            int[] arr = { 1, 5, 8, 9, 7 };
+            //int[] arr = { 1, 5, 8, 9, 7 };
             //int max = arr.Max();
             //Console.WriteLine(max);
 
@@ -92,12 +95,12 @@
             //}
 
 
-            int[] numbers = { 4, 6, 8, 7, 3 };
-            IEnumerable<int> lst = numbers.MyMethod<int>();
-            foreach (var item in lst)
-            {
-                Console.WriteLine(item);
-            }
+            //int[] numbers = { 4, 6, 8, 7, 3 };
+            //IEnumerable<int> lst = numbers.MyMethod<int>();
+            //foreach (var item in lst)
+            //{
+            //    Console.WriteLine(item);
+            //}
 
             //Console.WriteLine("Enter your Email Id: ");
             //string? emailid = Console.ReadLine();
@@ -110,6 +113,90 @@
             //    Console.WriteLine("Email Id is Not Valid");
             //}
 
+            #endregion
+
+            #region Anonymous Tyoes
+
+            #region User Input with Object Initializer
+            //Console.WriteLine("Enter your id : ");
+            //int id = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Enter your name: ");
+            //string nm = Console.ReadLine();
+            //Console.WriteLine("Enter your Dept: ");
+            //string dept = Console.ReadLine();
+            //Console.WriteLine("Enter your salary: ");
+            //double sal = Convert.ToDouble(Console.ReadLine());
+
+            //Emp emp = new Emp() { Id = id, Name = nm, Dept = dept, Salary = sal };
+
+            //emp.GetEmpDetails();
+            #endregion
+
+            #region Temporary Holder Class
+            //Holder holder = new Holder();
+
+            ////Fetching the records from db
+            //Console.WriteLine("Enter your name: ");
+            //holder.Name = Console.ReadLine();
+            //Console.WriteLine("Enter Dept: ");
+            //holder.Dept = Console.ReadLine();
+
+            //holder.UIInputs();
+
+            //Holder1 holder1 = new Holder1();
+
+            //Console.WriteLine("Enter your name: ");
+            //holder1.Name = Console.ReadLine();
+            //Console.WriteLine("Enter your Salary: ");
+            //holder1.Salary = Convert.ToDouble(Console.ReadLine());
+
+            //holder1.UIInputs();
+
+            #region Write Data in file of Holder class
+            //FileStream fs = null;
+            //if (File.Exists(filePath))
+            //{
+            //    fs = new FileStream(filePath, FileMode.Append, FileAccess.Write);
+            //}
+            //else
+            //{
+            //    fs = new FileStream(filePath, FileMode.Create, FileAccess.Write);
+            //}
+            //// StreamWriter write = new StreamWriter(fs);
+            //JsonSerializer.Serialize(fs, holder);
+            //JsonSerializer.Serialize(fs, holder1);
+            //fs.Close();
+            //Console.WriteLine("Done");
+            #endregion
+
+            #region Read the data
+            //using (FileStream fs = new FileStream(filePath, FileMode.Open, FileAccess.Read))
+            //{
+            //    JsonElement[] data = JsonSerializer.Deserialize<JsonElement[]>(fs);
+
+            //    Holder holder = data[0].Deserialize<Holder>();
+            //    Holder1 holder1 = data[1].Deserialize<Holder1>();
+
+            //    holder.UIInputs();
+            //    holder1.UIInputs();
+
+            //}
+
+            //fs.Close();
+
+            #endregion
+
+            #endregion
+
+            #region Anonymous Types
+            Console.WriteLine("Enter Name: ");
+            string nm = Console.ReadLine();
+            Console.WriteLine("Enter Dept: ");
+            string dept = Console.ReadLine();
+
+            var holder = new { Name = nm, Dept = dept };
+            Console.WriteLine($"Name:{holder.Name} , Dept: {holder.Dept}");
+            #endregion
             #endregion
         }
     }
@@ -144,5 +231,32 @@
         public string? Name { get; set; }
         public string? Dept { get; set; }
         public double? Salary { get; set; }
+
+        public void GetEmpDetails()
+        {
+            Console.WriteLine($"Id: {Id} , Name: {Name} , Dept: {Dept} , Salary: {Salary}");
+        }
+    }
+
+    public class Holder
+    {
+        public string Name { get; set; }
+        public string Dept { get; set; }
+
+        public void UIInputs()
+        {
+            Console.WriteLine($"Name: {Name}, Dept: {Dept}");
+        }
+    }
+
+    public class Holder1
+    {
+        public string Name { get; set; }
+        public double Salary { get; set; }
+
+        public void UIInputs()
+        {
+            Console.WriteLine($"Name: {Name}, Salary: {Salary}");
+        }
     }
 }

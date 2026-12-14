@@ -35,6 +35,8 @@
   <Project Path="34Demo_POCO/34Demo_POCO.csproj" Id="8fbf80f7-873e-47f6-9b46-30a2554e172b" />
   <Project Path="35Demo_MyORM/35Demo_MyORM.csproj" Id="70d81244-1d67-473c-8aa3-0380502dafe9" />
   <Project Path="36Demo_CSharpFeatures/36Demo_CSharpFeatures.csproj" Id="79549be4-83a4-4db8-949d-e22571c0790f" />
+  <Project Path="37Demo_CSharpFeatures/37Demo_CSharpFeatures.csproj" Id="0eced967-b2ad-4880-96bd-3340132901e6" />
+  <Project Path="38Demo_CSharpfeatures/38Demo_CSharpfeatures.csproj" Id="184fa196-f137-4de6-90cc-d78145bc5075" />
   <Project Path="OnlineFoodDeliverySystemAssignment/OnlineFoodDeliverySystemAssignment.csproj" Id="54a870c9-2240-45cd-a83c-7c5b02d0eb80" />
   <Project Path="OnlineFoodDeliverySystem_Console_App/OnlineFoodDeliverySystem_Console_App.csproj" Id="0b4fa7ae-2072-4f20-aa31-89a46d24685b" />
   <Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="78074f69-0298-4a87-ae33-2b7bcf4c5d13" />
