@@ -67,12 +67,23 @@ namespace _38Demo_CSharpfeatures
 
             #region Func<> Delegate
             Func<int, int, bool> sum = (n1, n2) => (n1 + n2) > 20;
+            //Console.WriteLine(SumOf(10,20));
+            Console.WriteLine(sum(10, 20));
+
+            Func<int, int, int> func1 = new Func<int, int, int>(SumOf);
+            Console.WriteLine(func1(10,20));
+
+
             #endregion
         }
 
         static void Display()
         {
             Console.WriteLine("Hi hello I am Working!");
+        }
+        static int SumOf(int n1,int n2)
+        {
+            return n1 + n2;
         }
     }
 

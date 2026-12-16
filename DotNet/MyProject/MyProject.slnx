@@ -37,6 +37,14 @@
   <Project Path="36Demo_CSharpFeatures/36Demo_CSharpFeatures.csproj" Id="79549be4-83a4-4db8-949d-e22571c0790f" />
   <Project Path="37Demo_CSharpFeatures/37Demo_CSharpFeatures.csproj" Id="0eced967-b2ad-4880-96bd-3340132901e6" />
   <Project Path="38Demo_CSharpfeatures/38Demo_CSharpfeatures.csproj" Id="184fa196-f137-4de6-90cc-d78145bc5075" />
+  <Project Path="39Demo_ExceptionHandling/39Demo_ExceptionHandling.csproj" Id="413803b8-e963-442a-91d9-286f1ecf0748" />
+  <Project Path="40Demo_GarbageCollector/40Demo_GarbageCollector.csproj" Id="5533877f-6525-4cd9-b090-62398ae392d9" />
+  <Project Path="41Demo_LINQ/41Demo_LINQ.csproj" Id="4a676cb2-1a56-4cdf-9281-e4ab0ea52053" />
+  <Project Path="42Demo_LINQ/42Demo_LINQ.csproj" Id="ffea1646-4c3f-4b3e-aa10-7c4c27ce0719" />
+  <Project Path="43Demo_Ado.Net/43Demo_Ado.Net.csproj" Id="f469caab-3d10-4935-b9db-7f4bb1cf00b7" />
+  <Project Path="44Demo_Connected/44Demo_Connected.csproj" Id="a5ef8f18-c7aa-4805-8c38-d0476d2c9240" />
+  <Project Path="45Demo_Disconnected/45Demo_Disconnected.csproj" Id="c5c03cd2-eba5-4588-b1fe-1240a7d55c59" />
+  <Project Path="46Demo_EntityFramework/46Demo_EntityFramework.csproj" Id="24c6051b-9b72-4133-8d7c-f878b7254c5c" />
   <Project Path="OnlineFoodDeliverySystemAssignment/OnlineFoodDeliverySystemAssignment.csproj" Id="54a870c9-2240-45cd-a83c-7c5b02d0eb80" />
   <Project Path="OnlineFoodDeliverySystem_Console_App/OnlineFoodDeliverySystem_Console_App.csproj" Id="0b4fa7ae-2072-4f20-aa31-89a46d24685b" />
   <Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="78074f69-0298-4a87-ae33-2b7bcf4c5d13" />
