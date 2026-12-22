@@ -1,3 +1,10 @@
 <Solution>
   <Project Path="01Demo_EFCore/01Demo_EFCore.csproj" />
+  <Project Path="02Demo_EmptyTable/02Demo_EmptyTable.csproj" Id="a7293a91-d4cb-4087-936c-1249e0ab1857" />
+  <Project Path="03Demo_MVCCore/03Demo_MVCCore.csproj" Id="6a9a4d3e-455f-40df-9dbc-c2a804e8f1f9" />
+  <Project Path="07Demo_ViewModel/07Demo_ViewModel.csproj" Id="e20a565c-44dc-429e-b8ba-4782775468bc" />
+  <Project Path="08Demo_LayoutPages/08Demo_LayoutPages.csproj" Id="beea0010-3557-4efa-b427-bdf87e5df3fa" />
+  <Project Path="09Demo_ConnectedAdoNET/09Demo_ConnectedAdoNET.csproj" Id="75e99b77-2f21-454c-8833-0f878394943c" />
+  <Project Path="10Demo_MVCFilters/10Demo_MVCFilters.csproj" Id="34f6e950-5a6d-471e-8efd-9fca41bb09cc" />
+  <Project Path="11Demo_CRUD_EF_WebAPIs/11Demo_CRUD_EF_WebAPIs.csproj" Id="7926b440-c062-438c-bb39-73fdb00416d4" />
 </Solution>

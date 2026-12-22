@@ -1,0 +1,16 @@
+namespace _07Demo_ViewModel
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+            builder.Services.AddControllersWithViews();
+            var app = builder.Build();
+
+            app.MapDefaultControllerRoute();//conventional based routing
+
+            app.Run();
+        }
+    }
+}
